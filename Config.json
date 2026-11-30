@@ -1,6 +1,9 @@
 {
   "maintenance": false,
+  "maintenance_msg": "Server under maintenance",
   "enabled": true,
-  "maintenance_msg": "Server is under maintenance. Try again later.",
-  "toast": "Successfully Started"
+  "version": "1.1",
+  "toast": "Mod Loaded Successfully",
+  "bypass_enabled": true,
+  "bypass_version": "1.0"
 }
